@@ -1,0 +1,32 @@
+name: HadesRealm
+version: 1.4.5
+main: com.example.hadesrealm.HadesRealmPlugin
+api-version: '1.21'
+depend: [HadesMedallion, ProtocolLib]
+softdepend: [LivesReputation]
+description: Shadow realm effects for players actively in Hades (true invis, out of combat).
+commands:
+  lurker:
+    description: Spawn a test lurker in front of you (only while you are in Hades); /lurker compass makes it hold the compass; /lurker guard places a permanent guard lurker
+    usage: /lurker [compass | guard [remove]]
+    permission: hadesrealm.admin
+  sethadescompass:
+    description: Set the location the Hades compass points to (your position, or give x y z [world])
+    usage: /sethadescompass [x y z [world]]
+    permission: hadesrealm.admin
+  givehadesframe:
+    description: Get a Hades portal (only seen in Hades, teleports to the Hades tp point); /givehadesframe remove deletes the ones within 4 blocks
+    usage: /givehadesframe [remove]
+    permission: hadesrealm.admin
+  hadesblock:
+    description: Turn the block you hold into a Hades block (once placed, only exists in Hades)
+    usage: /hadesblock
+    permission: hadesrealm.admin
+  sethadestp:
+    description: Set the Hades tp point (any dimension) that Hades portals send you to
+    usage: /sethadestp [x y z [world]]
+    aliases: [sethades]
+    permission: hadesrealm.admin
+permissions:
+  hadesrealm.admin:
+    default: op
