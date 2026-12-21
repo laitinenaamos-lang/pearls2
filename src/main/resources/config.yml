@@ -1,0 +1,21 @@
+# Seconds between pearl throws (0 = no cooldown)
+cooldown-seconds: 30
+
+# Multiplies the pearl's launch velocity. 0.7 = 30% slower than vanilla.
+# Note: because of gravity, distance drops by more than the speed does.
+velocity-multiplier: 0.7
+
+# Max stack size for ender pearls (vanilla is 16)
+max-stack-size: 8
+
+anti-glitch:
+  enabled: true
+  # The player's hitbox must not overlap any block's collision shape at the landing spot.
+  # 0.0 = strict (pearls that hit the side of a wall/stairs are denied).
+  # Raise toward 0.3 to tolerate flush-against-wall landings (less strict, more glitch-prone).
+  collision-shrink: 0.0
+
+messages:
+  on-cooldown: "&cYour ender pearl is on cooldown for &e{seconds}s&c."
+  glitch-blocked: "&cYou cannot pearl into blocks! Your pearl has been returned."
+  reloaded: "&aPearlControl config reloaded."

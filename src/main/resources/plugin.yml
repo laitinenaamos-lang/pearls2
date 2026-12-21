@@ -1,0 +1,17 @@
+name: PearlControl
+version: 1.0.0
+main: dev.pearlcontrol.PearlControl
+api-version: '1.21'
+description: Ender pearl cooldown, slower pearls, anti pearl-glitch and smaller stacks.
+commands:
+  pearlcontrol:
+    description: Reload the PearlControl config
+    usage: /pearlcontrol reload
+    permission: pearlcontrol.admin
+permissions:
+  pearlcontrol.admin:
+    description: Use /pearlcontrol
+    default: op
+  pearlcontrol.bypass:
+    description: Ignore the pearl cooldown and the anti pearl-glitch check
+    default: false
